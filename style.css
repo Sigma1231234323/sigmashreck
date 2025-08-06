@@ -1,0 +1,17 @@
+img {
+    width: 300px;
+
+}
+h1 {
+    color: blue;
+}
+body {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWP4B2dfqfvz_OVD7L8ViTygjiD9qRwzBNQQ&s");
+}
+button {
+    background-color: red;
+    height: 100px;
+    width: 100px;
+    border-radius: 100px;
+
+}
